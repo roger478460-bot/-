@@ -1,0 +1,191 @@
+:root {
+    --bg-dark: #121212;
+    --card-bg: #1e1e1e;
+    --primary-blue: #3498db;
+    --text-main: #e0e0e0;
+    --text-dim: #b0b0b0;
+    --accent: #00d4ff;
+    --img-border: #333;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+    margin: 0;
+    line-height: 1.8;
+}
+
+header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.user-meta {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: var(--accent);
+}
+
+.tagline {
+    color: var(--text-dim);
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: rgba(30, 30, 30, 0.95);
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+nav a {
+    color: var(--text-dim);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: var(--accent);
+    border-bottom: 2px solid var(--primary-blue);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+}
+
+.card, .job-detail, .bio-content {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid #333;
+}
+
+/* --- 職涯測驗區塊專用樣式 --- */
+.test-result-intro {
+    margin-bottom: 30px;
+    color: var(--text-dim);
+    font-size: 1.1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.test-image-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.result-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid var(--img-border);
+    margin: 15px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.img-caption {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    margin-top: 5px;
+}
+
+.result-analysis {
+    margin-top: 30px;
+    border-left: 5px solid var(--accent);
+    padding-left: 20px;
+    background-color: rgba(0, 212, 255, 0.05); /* 青藍色淡背景 */
+}
+
+.result-analysis h3 {
+    color: var(--accent);
+    margin-top: 0;
+}
+/* ------------------------------- */
+
+.tag {
+    background: #2c3e50;
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-right: 10px;
+    border: 1px solid var(--primary-blue);
+}
+
+.roadmap {
+    border-left: 3px solid var(--primary-blue);
+    padding-left: 20px;
+}
+
+.step {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.step::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 10px;
+    width: 12px;
+    height: 12px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: #0a0a0a;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+    .user-meta { flex-direction: column; gap: 10px; }
+    header h1 { font-size: 1.8rem; }
+}
